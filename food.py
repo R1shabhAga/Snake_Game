@@ -10,9 +10,6 @@ class Food(Turtle):
     self.speed("fastest")
     self.refresh()
 
-   
-
-
   def refresh(self):
     ranX = random.randint(-280,280)
     randY = random.randint(-280,280)
